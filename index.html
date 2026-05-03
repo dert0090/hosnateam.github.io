@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ücretsiz OSINT Platformu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>OSINT Platform</h1>
+            <p>Açık Kaynak İstihbarat Araçları ve Rehberi - Tamamen Ücretsiz</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="search-section">
+            <h2>Hızlı Arama</h2>
+            <input type="text" id="searchInput" placeholder="Aramak istediğiniz aracı veya tekniği yazın..." onkeyup="filterTools()">
+        </section>
+
+        <section class="tools-grid" id="toolsGrid">
+            
+            <div class="tool-card">
+                <h3>Sosyal Medya Analizi</h3>
+                <p>Kullanıcı adları veya e-posta adresleri ile sosyal medya profillerini tespit edin.</p>
+                <a href="https://checkusernames.com" target="_blank" class="btn">Araca Git</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>IP & Domain Sorgulama</h3>
+                <p>Web sitelerinin altyapısını ve IP adreslerinin konumunu öğrenin.</p>
+                <a href="https://who.is" target="_blank" class="btn">Araca Git</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>E-posta OSINT</h3>
+                <p>E-posta adreslerinin hangi sitelerde kayıtlı olduğunu kontrol edin.</p>
+                <a href="https://hunter.io" target="_blank" class="btn">Araca Git</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>Görsel Arama</h3>
+                <p>Fotoğrafların internet üzerindeki kaynaklarını ve konumlarını bulun.</p>
+                <a href="https://images.google.com" target="_blank" class="btn">Araca Git</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>Numara Analizi</h3>
+                <p>Telefon numaralarının ülke ve hat bilgilerini sorgulayın.</p>
+                <a href="https://freephonetracer.com" target="_blank" class="btn">Araca Git</a>
+            </div>
+
+            <div class="tool-card">
+                <h3>Veri Sızıntısı Kontrolü</h3>
+                <p>Kullanıcı adı veya e-postanızın veri ihlallerinde yer alıp almadığını kontrol edin.</p>
+                <a href="https://haveibeenpwned.com" target="_blank" class="btn">Araca Git</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 OSINT Platform. Tüm hakları saklıdır. Eğitim amaçlıdır.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
